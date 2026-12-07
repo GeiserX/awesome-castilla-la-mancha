@@ -2,7 +2,7 @@
 
 Si publicas o alojas tus propios proyectos, estas herramientas y descuentos encajan bien con Awesome Castilla-La Mancha:
 
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — un VPS Linux preparado para Docker para alojar tus propios proyectos; **hasta un 20 % de descuento** en tu primer plan de 12 meses o más (código `ZETQINFOOMAB`).
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — un VPS Linux preparado para Docker para alojar tus propios proyectos; **hasta un 20 % de descuento** en tu primer plan de 12 meses o más para nuevos clientes (código `ZETQINFOOMAB`).
 - **[Railway](https://railway.com?referralCode=QfZlHJ)** — para desplegar proyectos Git y Docker sin mantener un servidor; **20 $ de crédito** al pasar a un plan de pago.
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — otro proyecto del mismo autor: un panel autoalojado que pone a trabajar el hardware que tienes parado en casa.
 - Más herramientas y descuentos de los proyectos de GeiserX: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
