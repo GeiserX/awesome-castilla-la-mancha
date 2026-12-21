@@ -8,6 +8,33 @@ Repos que fueron retirados de la lista porque fueron archivados, deprecados o ya
 
 ## Deprecados
 
+- [Agenda 2030 Albacete](https://github.com/carmenbelenm/02003-Albacete) - Sin commits en la rama principal desde 2024-08.
+- [Anuario Ornitológico de Albacete](https://github.com/sao-albacete/aoa) - Sin commits en la rama principal desde 2024-12.
+- [AOA Android](https://github.com/sao-albacete/aoa-android) - Sin commits en la rama principal desde 2016-04.
+- [AOA REST API](https://github.com/sao-albacete/aoa-rest) - Sin commits en la rama principal desde 2016-05.
+- [CLM Ethnobotany DB](https://github.com/drivera2001/Castilla-La-Mancha-Ethnobotany-DB) - Sin commits en la rama principal desde 2025-07.
+- [CLM Municipios](https://github.com/Danii137/clm-municipios) - Sin commits en la rama principal desde 2025-10.
+- [Curso LaTeX para TFG](https://github.com/JesusSalido/Curso-LaTeX4TFG) - Sin commits en la rama principal desde 2024-02.
+- [eBird API Java SDK](https://github.com/sao-albacete/ebird-api-java-sdk) - Sin commits en la rama principal desde 2021-03.
+- [Elige Tu Cole](https://github.com/TomellosoTech/elige-tu-cole) - Sin commits en la rama principal desde 2021-01.
+- [Evaluación Educativa CLM](https://github.com/rmontanana/Evaluacion.old.symfony) - Sin commits en la rama principal desde 2014-02.
+- [Forecasting Empleo CLM](https://github.com/IsidroHidalgo/Forecasting) - Sin commits en la rama principal desde 2022-05.
+- [Ictiofauna CLM](https://github.com/flopezlosada/ictiofauna) - Sin commits en la rama principal desde 2021-04.
+- [JSCIP](https://github.com/ricortegal/jscip) - Sin commits en la rama principal desde 2017-01.
+- [Katangapp Android](https://github.com/gdgtoledo/katangapp-android) - Sin commits en la rama principal desde 2017-10.
+- [Katangapp API](https://github.com/gdgtoledo/katangapp-api) - Sin commits en la rama principal desde 2018-03.
+- [Katangapp Backend](https://github.com/gdgtoledo/katangapp-backend) - Sin commits en la rama principal desde 2017-08.
+- [Katangapp Frontend](https://github.com/gdgtoledo/katangapp-frontend) - Sin commits en la rama principal desde 2019-07.
+- [Katangapp iOS](https://github.com/gdgtoledo/katangapp-ios) - Sin commits en la rama principal desde 2017-05.
+- [Mapas Paro CLM](https://github.com/IsidroHidalgo/GenerarMapas) - Sin commits en la rama principal desde 2021-03.
+- [Observatorio Robótico MCCM](https://github.com/jgm1986/MCCM-Robotic-Observatory) - Sin commits en la rama principal desde 2016-10.
+- [Open Data Tomelloso](https://github.com/TomellosoTech/opendata) - Sin commits en la rama principal desde 2020-02.
+- [Plantilla TFG ESI-UCLM](https://github.com/JesusSalido/TFG_ESI_UCLM) - Sin commits en la rama principal desde 2025-07.
+- [Riego Inteligente Viñedos CLM](https://github.com/abelpalomares/TFM-vineyard-intelligent-irrigation) - Sin commits en la rama principal desde 2025-10.
+- [Talabus](https://github.com/gdgtoledo/talabus) - Sin commits en la rama principal desde 2018-01.
+- [Tomelloso 3D](https://github.com/Oretana/Tomelloso) - Sin commits en la rama principal desde 2019-06.
+- [Tomelloso Virtual](https://github.com/TomellosoTech/tomelloso-virtual) - Sin commits en la rama principal desde 2020-03.
+
 ## No cumplen criterios
 
 - [Alcohol Risk Prediction](https://github.com/UCLM-SIMD/alcohol_risk_prediction) - Herramienta genérica de predicción de riesgo de alcoholismo mediante ML, no específica de CLM.
